@@ -22,6 +22,6 @@ An android application for using old android smartphones as security cameras at 
 * Commit some changes to foo and send out for review
 > >     <make changes>
 > >     $ git commit
-> >     $ git push origin HEAD:ref/for/master
+> >     $ git push origin HEAD:refs/for/master
 * A gerrithub review will be published. Address review comments and send more patches until it is approved.
 * Click "Submit" button once the change is approved.
